@@ -5,10 +5,10 @@ def count_letters(message:str) ->int:
                 count += 1
     return count
 
-# message:str = input("Message:")
-# print("Letters:" ,count_letters(message))
+message:str = input("Message:")
+print("Letters:" ,count_letters(message))
 
-print(count_letters("Contoso HQ"))
-print(count_letters("TEA-250G"))
-print(count_letters("2026-11-01"))
-print(count_letters("") )
+# print(count_letters("Contoso HQ"))
+# print(count_letters("TEA-250G"))
+# print(count_letters("2026-11-01"))
+# print(count_letters("") )
