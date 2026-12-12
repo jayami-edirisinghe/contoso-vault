@@ -43,49 +43,49 @@ def decrypt(ciphertext:str ,key:int)-> str:
 
     return plaintext
 
-# message: str = input("Message: ")   
-# key: int = int(input("Key: "))
+message: str = input("Message: ")   
+key: int = int(input("Key: "))
 
-# ciphertext:str = encrypt(message,key)
-# print("Ciphertext:",ciphertext)
+ciphertext:str = encrypt(message,key)
+print("Ciphertext:",ciphertext)
 
-# plaintext:str = decrypt(ciphertext,key)
-# print("Plaintext:", plaintext)
+plaintext:str = decrypt(ciphertext,key)
+print("Plaintext:", plaintext)
 
-# assert plaintext == message
+assert plaintext == message
 
-#test 1
-print(shift_char("A", 3))
+# #test 1
+# print(shift_char("A", 3))
 
-#test 2
-print(shift_char("z", 1))
+# #test 2
+# print(shift_char("z", 1))
 
-#test 3
-print(shift_char("Y", 25))
+# #test 3
+# print(shift_char("Y", 25))
 
-#test 4
-print(shift_char("c", -3))
+# #test 4
+# print(shift_char("c", -3))
 
-#test 5
-print(shift_char("7", 5))
+# #test 5
+# print(shift_char("7", 5))
 
-#test 6
-print(shift_char(" ", 3))
+# #test 6
+# print(shift_char(" ", 3))
 
-#test 7
-print(encrypt("Meet at Contoso HQ!", 3))
+# #test 7
+# print(encrypt("Meet at Contoso HQ!", 3))
 
-#test 8
-print(encrypt("Contoso HQ", 25))
+# #test 8
+# print(encrypt("Contoso HQ", 25))
 
-#test 9
-print(encrypt("Contoso HQ", 0))
+# #test 9
+# print(encrypt("Contoso HQ", 0))
 
-#test 10
-print(decrypt("Phhw dw Frqwrvr KT!", 3))
+# #test 10
+# print(decrypt("Phhw dw Frqwrvr KT!", 3))
 
-#test 11
-print(decrypt("Ydaqz ynmd 42, qnnl 7.", 25))
+# #test 11
+# print(decrypt("Ydaqz ynmd 42, qnnl 7.", 25))
 
 
 
