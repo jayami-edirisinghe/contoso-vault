@@ -1,7 +1,4 @@
-
 ALPHABET_SIZE:int = 26
-
-
 
 def shift_char(character:str,key:int) -> str:  #key:int -25 to 25
     if"A"<=character<="Z":
