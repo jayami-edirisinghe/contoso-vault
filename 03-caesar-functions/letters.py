@@ -8,7 +8,7 @@ def count_letters(message:str)->int:
 message:str = input("Message: ")
 print("Letters: ",count_letters(message))
 
-# test cases
+#test 
 # print(count_letters("Contoso HQ"))
 # print(count_letters("TEA-250G"))
 # print(count_letters("2026-11-01"))
