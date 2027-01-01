@@ -17,6 +17,20 @@ def create_document(
 
     return document
 
+def check_key(document:dict, key:int):
+    result = decrypt(document["check"],key)
+
+    if result == "CONTOSO-VAULT":
+        return True
+    else:
+        return False
+
+def find_document(documents:list[dict], number:int)-> dict|None:
+    for document in documents:
+        if document["id"]==number:
+            return document
+    return None
+        
 
 if __name__ == "__main__":
     documents: list[dict] = []
@@ -32,9 +46,16 @@ if __name__ == "__main__":
             title: str = input("Title: ")
             body: str = input("Body: ")
             key: int = int(input("Key: "))
+
+            while key < 1 or key > 25:
+                print("Key must be from 1 to 25")
+                key:int = int(input("Key: "))
+
             document: dict = create_document(documents, title, body, key)
             number: int = document["id"]
             print(f"Saved document {number}.")
+
+
         elif choice == "2":
             if len(documents) == 0:
                 print("No documents.")
@@ -43,6 +64,28 @@ if __name__ == "__main__":
                     number = document["id"]
                     title = document["title"]
                     print(f"{number}. {title}")
+
+        elif choice == "3":
+            number:int = int(input("ID: "))
+            document = find_document(documents,number)
+            
+            if document is None:
+                print("No such document")
+
+            else:
+                for attempt in range(3):
+                    key:int = int(input("Key: "))  
+
+                    if check_key(document,key):
+                        body = decrypt(document["body"],key)
+                        print(f"Body:{body}")
+                        break
+                    else:
+                        print("Wrong key")
+                else:
+                    print("Too many attempts.")
+                    
+
         elif choice == "4":
             print("Goodbye.")
             break
