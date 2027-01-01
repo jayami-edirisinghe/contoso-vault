@@ -48,7 +48,7 @@ if __name__ == "__main__":
             key: int = int(input("Key: "))
 
             while key < 1 or key > 25:
-                print("Key must be from 1 to 25")
+                print("Key must be from 1 to 25.")
                 key:int = int(input("Key: "))
 
             document: dict = create_document(documents, title, body, key)
@@ -70,7 +70,7 @@ if __name__ == "__main__":
             document = find_document(documents,number)
             
             if document is None:
-                print("No such document")
+                print("No such document.")
 
             else:
                 for attempt in range(3):
@@ -78,10 +78,10 @@ if __name__ == "__main__":
 
                     if check_key(document,key):
                         body = decrypt(document["body"],key)
-                        print(f"Body:{body}")
+                        print(f"Body: {body}")
                         break
                     else:
-                        print("Wrong key")
+                        print("Wrong key.")
                 else:
                     print("Too many attempts.")
                     
