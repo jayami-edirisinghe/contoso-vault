@@ -17,7 +17,7 @@ def create_document(
 
     return document
 
-def check_key(document:dict, key:int):
+def check_key(document:dict, key:int)->bool:
     result = decrypt(document["check"],key)
 
     if result == "CONTOSO-VAULT":
